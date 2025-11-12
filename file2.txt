@@ -1,2 +1,3 @@
 initial version
 feature A added
+bug fix in feature A

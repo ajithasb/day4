@@ -1,1 +1,1 @@
-new line for file2
+initial version

@@ -1,2 +1,6 @@
 Initial content
+<<<<<<< Updated upstream
 hotfix applied
+=======
+feature x in progress
+>>>>>>> Stashed changes

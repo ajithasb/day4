@@ -1,3 +1,5 @@
 initial version
 feature A added
 bug fix in feature A
+refactor feature A
+final polish before release
